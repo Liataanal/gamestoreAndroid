@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <path android:fillColor="@color/pastel_purple_button" android:pathData="M0,0h64v64h-64z"/>
+    <path android:fillColor="#E91E63" android:pathData="M12,12h8v8h-8z"/>
+    <path android:fillColor="#2196F3" android:pathData="M44,44h8v8h-8z"/>
+</vector>

@@ -1,0 +1,14 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Gunakan warna ungu pastel yang sudah ada di colors.xml -->
+        <item name="colorPrimary">@color/pastel_purple_button</item>
+        <item name="colorPrimaryDark">@color/pastel_purple_accent</item>
+        <item name="colorAccent">@color/pastel_purple_button</item>
+    </style>
+
+    <style name="AppTheme.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>
